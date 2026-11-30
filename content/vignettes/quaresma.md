@@ -33,7 +33,7 @@ oc:
 
 Quarèsma est le grand rival de [Sent Pançard](./#vignette/sentpancard).
 
-Personnage triste et sombre, Quarèsma incarne **l'austérité et la privation**, la morale puritaine et la volonté de mettre fin aux débordements. Son désir le plus cher : arrêter à la fête et voir le retour à l'ordre 😞
+Personnage triste et sombre, Quarèsma incarne **l'austérité et la privation**, la morale puritaine et la volonté de mettre fin aux débordements. Son désir le plus cher : arrêter la fête et voir le retour à l'ordre 😞
 
 ### Son costume
 
