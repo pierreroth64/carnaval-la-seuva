@@ -29,7 +29,7 @@ oc:
     ### Lo son retorn
 
     En exili en Aragon, que trauca los pireneus acompanhat deus sons fidèus  [palhassas](./#vignette/palhassas) e que's presenta a las pòrtas deu viltage entà préner las claus 🗝️.
-    Lo temps d'un dia, qu'espandeish la holia deu Carnaval per las carrèras 🎊... plan susvelhat totun per [Carronha](./#vignette/carronha) e l'uelh maishant de [Quaresma](./#vignette/quaresma) !
+    Lo temps d'un dia, qu'espandeish la holia deu Carnaval per las carrèras 🎊... plan susvelhat totun per [Carronha](./#vignette/carronha) e l'uelh maishant de [Quarèsma](./#vignette/quaresma) !
 ---
 
 ### Sa Majesté Sent Pançard
@@ -43,5 +43,5 @@ Accusé de tous les maux de la terre, il est le parfait **bouc-émissaire**, res
 ### Son retour
 
 En exil en Aragon, il traverse les pyrénées accompagné de ses fidèles [palhassas](./#vignette/palhassas) et se présente aux portes du village pour en prendre les clés 🗝️.
-Le temps d'une journée, il diffuse la folie du Carnaval dans les rues 🎊... sous la surveillance de [Carronha](./#vignette/carronha)  et l'oeil réprobateur de [Quaresma](./#vignette/caresma) !
+Le temps d'une journée, il diffuse la folie du Carnaval dans les rues 🎊... sous la surveillance de [Carronha](./#vignette/carronha)  et l'oeil réprobateur de [Quarèsma](./#vignette/quaresma) !
 
